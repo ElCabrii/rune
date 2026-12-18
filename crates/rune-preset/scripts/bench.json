@@ -1,0 +1,17 @@
+{
+  "events": [
+    {"t": 0.30, "type": "tap", "key": "pick-Style"},
+    {"t": 0.50, "type": "drag", "key": "menu-Style-item0", "dx": 60, "dy": 90, "dur": 0.9},
+    {"t": 1.60, "type": "tap", "key": "menu-Style-item2"},
+    {"t": 1.90, "type": "key", "name": "r"},
+    {"t": 2.20, "type": "key", "name": "d"},
+    {"t": 2.50, "type": "drag", "key": "page", "dx": 0, "dy": -600, "dur": 1.0},
+    {"t": 3.60, "type": "drag", "key": "page", "dx": 0, "dy": 600, "dur": 0.9},
+    {"t": 4.60, "type": "tap", "key": "page-02"},
+    {"t": 4.90, "type": "drag", "key": "page", "dx": 0, "dy": -600, "dur": 0.9},
+    {"t": 5.90, "type": "tap", "key": "page-01"},
+    {"t": 6.20, "type": "tap", "key": "pick-Font"},
+    {"t": 6.40, "type": "drag", "key": "menu-Font-item1", "dx": 40, "dy": 120, "dur": 0.9},
+    {"t": 7.50, "type": "tap", "key": "menu-Font-item2"}
+  ]
+}
