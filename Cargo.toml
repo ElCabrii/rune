@@ -9,6 +9,7 @@ members = [
     "crates/rune-base64",
     "crates/rune-brotli",
     "crates/rune-cli",
+    "crates/rune-preset",
     "crates/rune-codecs",
     "crates/rune-core",
     "crates/rune-cpu-boot",
@@ -95,6 +96,7 @@ members = [
     "crates/rune-xkb",
     "crates/rune-zstd",
     "themes/opencode",
+    "themes/shadcn",
     "examples/android-gallery",
     "examples/android-hello",
     "examples/hello",
@@ -201,6 +203,7 @@ default-members = [
     "crates/rune-window",
     "crates/rune-x11",
     "themes/opencode",
+    "themes/shadcn",
 ]
 exclude = ["crates/rune-engine-dylib", "crates/rune-dylib", "tools/rune-dev-guard", "tools/mermaid-wasm", "tools/shader-precompile", "tools/mermaid-wasm/rune-shim", "tools/spell-wasm", "tools/ratex-math-wasm", "tools/ratex-math-wasm/pack"]
 
@@ -302,6 +305,7 @@ rune-x11 = { path = "crates/rune-x11" }
 rune-xkb = { path = "crates/rune-xkb" }
 rune-zstd = { path = "crates/rune-zstd" }
 rune-theme-opencode = { path = "themes/opencode" }
+rune-theme-shadcn = { path = "themes/shadcn" }
 
 # Shared external crates.
 bytemuck = { version = "1.25", features = ["min_const_generics"] }

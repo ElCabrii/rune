@@ -100,3 +100,56 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE
 ```
+
+---
+
+## 5. shadcn/ui Preset Registry Data (`themes/shadcn/`, generated)
+
+Colour themes, base colours, font definitions and the per-style component measurements in `themes/shadcn/src/registry/data.rs` and `themes/shadcn/src/fonts.rs` were generated from shadcn/ui's public registry (`apps/v4/registry/` and `apps/v4/lib/font-definitions.ts`, repository `https://github.com/shadcn-ui/ui`, commit `b19754fa65a9b47d361d1c4c3d4167505fdaf41c`) by `themes/shadcn/tools/gen.mjs` and `themes/shadcn/tools/fonts.mjs`. The same commit's UI layout and copy also served as the reference for `crates/rune-preset` (the preset dashboard).
+
+```text
+MIT License
+
+Copyright (c) 2023 shadcn
+```
+
+Fonts are not bundled: `rune-preset` downloads a chosen font on first use from Google Fonts' repository (`https://github.com/google/fonts`, commit pinned per file in `themes/shadcn/src/fonts.rs`, verified by SHA-256) and caches it under the app cache directory. Fonts there carry their own licences (SIL Open Font License 1.1, and Apache-2.0 for Roboto Slab), recorded per file in `themes/shadcn/src/fonts.rs`.
+
+## 6. shadcn Preset Icon Sets (`themes/shadcn/src/icons/`, generated)
+
+The five icon libraries a shadcn preset can pick were generated from their official npm packages by `themes/shadcn/tools/icons.mjs` (56 icons each, view boxes and stroke widths preserved):
+
+- **Lucide** — `lucide-static 0.468.0` (`https://lucide.dev`)
+
+```text
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of
+Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+```
+
+- **Tabler Icons** — `@tabler/icons 3.31.0` (`https://github.com/tabler/tabler-icons`)
+
+```text
+MIT License
+
+Copyright (c) 2020-2024 Paweł Kuna
+```
+
+- **Phosphor Icons** (regular weight) — `@phosphor-icons/core 2.1.1` (`https://phosphoricons.com`)
+
+```text
+MIT License
+
+Copyright (c) 2023 Phosphor Icons
+```
+
+- **Remix Icon** — `remixicon 4.6.0` (`https://github.com/Remix-Design/remixicon`) — **Apache License 2.0** (the full licence text applies; see `https://www.apache.org/licenses/LICENSE-2.0`)
+
+- **HugeIcons** (free set) — `@hugeicons/core-free-icons 4.5.0` (`https://hugeicons.com`)
+
+```text
+MIT License
+
+Copyright (c) 2025 Hugeicons
+```

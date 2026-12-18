@@ -1989,6 +1989,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "rune-preset"
+version = "0.0.1"
+dependencies = [
+ "rune",
+ "rune-kit-core",
+ "rune-sha",
+ "rune-theme-opencode",
+ "rune-theme-shadcn",
+ "rune-update",
+]
+
+[[package]]
 name = "rune-preview"
 version = "0.0.1"
 dependencies = [
@@ -2305,6 +2317,14 @@ dependencies = [
  "rune",
  "rune-json",
  "rune-kit",
+ "rune-kit-core",
+]
+
+[[package]]
+name = "rune-theme-shadcn"
+version = "0.0.1"
+dependencies = [
+ "rune",
  "rune-kit-core",
 ]
 
