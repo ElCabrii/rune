@@ -1,0 +1,16 @@
+[package]
+name = "rune-theme-shadcn"
+version = "0.0.1"
+edition.workspace = true
+license.workspace = true
+description = "shadcn/ui presets for rune-kit: the preset codec, shadcn's colours, styles, fonts and icon sets."
+
+[dependencies]
+rune = { workspace = true }
+rune-kit-core = { workspace = true }
+
+[dev-dependencies]
+rune = { workspace = true, default-features = true }
+
+[lints]
+workspace = true
